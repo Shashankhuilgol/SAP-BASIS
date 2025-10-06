@@ -1,0 +1,15 @@
+# SAP BASIS Notes
+
+SAP is an ERP (Enterprise Resource Planning) software used by companies to manage business operations like finance, HR, logistics, etc.
+
+SAP Basis is the technical foundation that enables SAP applications to run. Think of it as the **system administration of SAP**. It involves managing the SAP environment, users, servers, and database.
+
+## Key Responsibilities of SAP Basis:
+
+- Installing and configuring SAP systems
+- Managing users and authorizations
+- Monitoring system performance
+- Applying patches, updates, and upgrades
+- Database administration (DBA) tasks
+- Managing transports between SAP systems
+- Ensuring system security and backups
